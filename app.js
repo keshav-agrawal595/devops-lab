@@ -1,1 +1,1 @@
-console.log('DevOps Application v1.0');
+// Base application configuration
